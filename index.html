@@ -1,0 +1,814 @@
+<!DOCTYPE html><html><head>
+      <title>药理</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\ASUS\.vscode\extensions\shd101wyy.markdown-preview-enhanced-0.8.20\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <!-- The content below will be included at the end of the <head> element. --><script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script></head><body for="html-export">
+    
+    
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="胆碱受体激动剂cholinomimetics--cholinoceptor-agonists">胆碱受体激动剂（Cholinomimetics / Cholinoceptor Agonists） </h1>
+<h2 id="概述">概述 </h2>
+<ul>
+<li><strong>作用机制</strong>：直接或间接激动胆碱受体，模拟乙酰胆碱（ACh）效应。</li>
+<li><strong>分类</strong>：按作用机制分为<strong>直接胆碱受体激动剂</strong>和<strong>间接胆碱受体激动剂（抗胆碱酯酶药）</strong>。</li>
+</ul>
+<h3 id="-胆碱能受体效应总览表">📊 胆碱能受体效应总览表 </h3>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">效应器官/组织</th>
+<th style="text-align:left">受体类型</th>
+<th style="text-align:left">胆碱能效应（激动时）</th>
+<th style="text-align:left">临床意义或备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>眼</strong></td>
+<td style="text-align:left">虹膜括约肌</td>
+<td style="text-align:left"><strong>M₃</strong></td>
+<td style="text-align:left"><strong>收缩</strong> → <strong>瞳孔缩小（缩瞳）</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"></td>
+<td style="text-align:left">睫状肌</td>
+<td style="text-align:left"><strong>M₃</strong></td>
+<td style="text-align:left"><strong>收缩</strong> → <strong>调节痉挛（视近物）</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>心脏</strong></td>
+<td style="text-align:left">窦房结</td>
+<td style="text-align:left"><strong>M₂</strong></td>
+<td style="text-align:left"><strong>心率减慢（负性频率）</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"></td>
+<td style="text-align:left">房室结</td>
+<td style="text-align:left"><strong>M₂</strong></td>
+<td style="text-align:left"><strong>传导减慢（负性传导）</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"></td>
+<td style="text-align:left">心肌</td>
+<td style="text-align:left"><strong>M₂</strong></td>
+<td style="text-align:left"><strong>收缩力减弱（负性肌力）</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>血管</strong></td>
+<td style="text-align:left">大多数血管</td>
+<td style="text-align:left"><strong>M₃</strong>（内皮）</td>
+<td style="text-align:left"><strong>内皮依赖性舒张</strong> → 血压<strong>略降</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>呼吸道</strong></td>
+<td style="text-align:left">支气管平滑肌</td>
+<td style="text-align:left"><strong>M₃</strong></td>
+<td style="text-align:left"><strong>收缩</strong> → 支气管痉挛</td>
+</tr>
+<tr>
+<td style="text-align:left"></td>
+<td style="text-align:left">支气管腺体</td>
+<td style="text-align:left"><strong>M₃</strong></td>
+<td style="text-align:left"><strong>分泌增加</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>胃肠道</strong></td>
+<td style="text-align:left">胃肠壁平滑肌</td>
+<td style="text-align:left"><strong>M₃</strong></td>
+<td style="text-align:left"><strong>收缩力、张力增加</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"></td>
+<td style="text-align:left">胃肠道括约肌</td>
+<td style="text-align:left"><strong>M₃</strong></td>
+<td style="text-align:left"><strong>松弛</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"></td>
+<td style="text-align:left">肠壁神经丛</td>
+<td style="text-align:left"><strong>N</strong>（神经节）</td>
+<td style="text-align:left"><strong>促进神经冲动传递</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"></td>
+<td style="text-align:left">腺体（胃、肠）</td>
+<td style="text-align:left"><strong>M₃</strong></td>
+<td style="text-align:left"><strong>分泌显著增加</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>泌尿系统</strong></td>
+<td style="text-align:left">膀胱逼尿肌</td>
+<td style="text-align:left"><strong>M₃</strong></td>
+<td style="text-align:left"><strong>收缩</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"></td>
+<td style="text-align:left">膀胱三角区与括约肌</td>
+<td style="text-align:left"><strong>M₃</strong></td>
+<td style="text-align:left"><strong>松弛</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>外分泌腺</strong></td>
+<td style="text-align:left">唾液腺</td>
+<td style="text-align:left"><strong>M₃</strong></td>
+<td style="text-align:left"><strong>分泌大量稀薄唾液</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"></td>
+<td style="text-align:left">汗腺</td>
+<td style="text-align:left"><strong>M₃</strong></td>
+<td style="text-align:left"><strong>全身分泌增加（温热性发汗）</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"></td>
+<td style="text-align:left">泪腺、鼻咽腺体</td>
+<td style="text-align:left"><strong>M₃</strong></td>
+<td style="text-align:left"><strong>分泌增加</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>骨骼肌</strong></td>
+<td style="text-align:left">神经肌肉接头</td>
+<td style="text-align:left"><strong>N<sub>M</sub></strong></td>
+<td style="text-align:left"><strong>骨骼肌收缩（终极去极化）</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>自主神经节</strong></td>
+<td style="text-align:left">交感与副交感神经节</td>
+<td style="text-align:left"><strong>N<sub>N</sub></strong></td>
+<td style="text-align:left"><strong>神经节兴奋</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>中枢神经系统</strong></td>
+<td style="text-align:left">广泛区域</td>
+<td style="text-align:left"><strong>M、N</strong>（为主）</td>
+<td style="text-align:left"><strong>复杂（小剂量兴奋，大剂量抑制）</strong></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="一--直接胆碱受体激动剂">一、 直接胆碱受体激动剂 </h2>
+<p>直接与胆碱受体结合，产生拟胆碱作用。</p>
+<h3 id="一-m-n受体激动剂完全拟胆碱药">（一） M、N受体激动剂（完全拟胆碱药） </h3>
+<p><strong>代表药物：乙酰胆碱（ACh）</strong></p>
+<ul>
+<li><strong>特点</strong>：体内神经递质，易被胆碱酯酶水解，临床罕用。</li>
+<li><strong>作用</strong>：激动M、N受体，产生全部胆碱能效应（M样、N样作用）。</li>
+</ul>
+<h3 id="二-m受体激动剂节后拟胆碱药">（二） M受体激动剂（节后拟胆碱药） </h3>
+<p><strong>代表药物：毛果芸香碱（Pilocarpine）</strong></p>
+<p><strong>药理作用</strong>：选择性激动M受体，对眼和腺体作用最明显。</p>
+<ol>
+<li><strong>眼</strong>：
+<ul>
+<li><strong>缩瞳</strong>：瞳孔括约肌收缩。</li>
+<li><strong>降低眼内压</strong>：通过缩瞳，拉平虹膜，虹膜根部变薄，前房角间隙扩大，促进房水流入巩膜静脉窦。</li>
+<li><strong>调节痉挛</strong>：睫状肌收缩，悬韧带放松，晶状体变厚，用于视近物。</li>
+</ul>
+</li>
+<li><strong>腺体</strong>：明显增加<strong>汗腺、唾液腺</strong>的分泌，并增加泪腺、胃腺、胰腺、小肠腺、呼吸道黏膜的分泌。<br>
+<strong>临床应用</strong>：</li>
+<li><strong>青光眼</strong>（首选之一）：
+<ul>
+<li>闭角型：通过缩瞳、拉平虹膜，开放前房角，促进房水流出。</li>
+<li>开角型：（早期有一定疗效，机制未明）</li>
+</ul>
+</li>
+<li><strong>虹膜炎</strong>：与扩瞳药（如阿托品）交替使用，防止虹膜与晶状体粘连。</li>
+<li><strong>口腔干燥症</strong>（如放疗或干燥综合征所致）。</li>
+<li><strong>阿托品中毒</strong>（对抗作用）<br>
+<strong>不良反应</strong>：</li>
+</ol>
+<ul>
+<li>局部：视力模糊、眉弓部疼痛、近视。</li>
+<li>全身吸收过量：M样症状（出汗、流涎、腹痛、腹泻、支气管痉挛等）。</li>
+</ul>
+<h3 id="三-n受体激动剂">（三） N受体激动剂 </h3>
+<p><strong>代表药物：烟碱（Nicotine）</strong></p>
+<ul>
+<li><strong>特点</strong>：小剂量激动N受体，大剂量先兴奋后阻断。<strong>无临床治疗价值</strong>（主要作为烟草依赖性成分与研究工具药）。</li>
+</ul>
+<hr>
+<h2 id="二--间接胆碱受体激动剂抗胆碱酯酶药">二、 间接胆碱受体激动剂（抗胆碱酯酶药） </h2>
+<p>通过抑制胆碱酯酶（AChE），减少ACh水解，提高突触间隙ACh浓度，间接增强胆碱能效应。</p>
+<h3 id="一-可逆性抗胆碱酯酶药">（一） 可逆性抗胆碱酯酶药 </h3>
+<p><strong>药理作用</strong>：</p>
+<ol>
+<li><strong>眼</strong>：缩瞳（瞳孔括约肌收缩）、调节痉挛（睫状肌收缩）</li>
+<li><strong>胃肠道</strong>：新斯的明促进胃平滑肌收缩，胃酸分泌，促进食管、胃肠蠕动</li>
+<li><strong>骨骼肌神经肌肉接头</strong>：大多数主要是抑制神经肌肉接头AChE，季铵类（如新斯的明）还可直接激动N<sub>M</sub>受体。可逆转<strong>非除极化型肌松药</strong>（如筒箭毒碱）引起的肌肉麻痹。</li>
+<li><strong>心血管系统</strong>：心率减慢，心输出量下降。</li>
+</ol>
+<p><strong>临床应用</strong>：</p>
+<ol>
+<li><strong>重症肌无力</strong>：自身免疫病，血清可见抗N<sub>M</sub>受体的抗体，N<sub>M</sub>受体减少。新斯的明、吡斯的明、安贝氯铵为控制重症肌无力药物。</li>
+<li><strong>腹气胀和尿潴留</strong>：新斯的明皮下或肌内注射，溴化新斯的明可口服。</li>
+<li><strong>青光眼</strong>：以毒扁豆碱、地美溴铵应用相对较多。</li>
+<li><strong>竞争性N<sub>M</sub>/M受体阻断药过量时的解毒</strong>：</li>
+</ol>
+<ul>
+<li>新斯的明、依酚氯铵和加兰他敏——竞争性N<sub>M</sub>受体阻断药如筒箭毒碱过量时的解毒。</li>
+<li>毒扁豆碱——M胆碱受体阻断药如阿托品中毒的解救。</li>
+</ul>
+<ol start="5">
+<li><strong>阿尔茨海默病</strong>：多奈哌齐、加兰他敏延缓轻中度AD进程。</li>
+</ol>
+<p><strong>代表药物：新斯的明（Neostigmine）</strong></p>
+<ul>
+<li><strong>作用机制</strong>：与AChE可逆性结合，抑制其活性。</li>
+<li><strong>作用特点</strong>：
+<ul>
+<li>对骨骼肌兴奋作用最强（除抑制AChE外，还直接激动N₂受体、促进运动神经末梢释放ACh）。</li>
+<li>对胃肠道、膀胱平滑肌兴奋作用较强。</li>
+<li>对眼、心血管、支气管平滑肌及腺体作用较弱。</li>
+</ul>
+</li>
+<li><strong>临床应用</strong>：
+<ol>
+<li><strong>重症肌无力</strong>。</li>
+<li><strong>术后腹气胀与尿潴留</strong>。</li>
+<li><strong>阵发性室上性心动过速</strong>。</li>
+<li><strong>非去极化型肌松药（如筒箭毒碱）过量中毒的解救</strong>。</li>
+</ol>
+</li>
+<li><strong>禁忌症</strong>：机械性肠梗阻、尿路梗阻、支气管哮喘。</li>
+<li><strong>其他药物</strong>：
+<ul>
+<li><strong>吡斯的明</strong>：作用较新斯的明弱、持久，用于重症肌无力维持治疗。</li>
+<li><strong>依酚氯铵</strong>：起效快、作用短，用于重症肌无力诊断。</li>
+<li><strong>毒扁豆碱</strong>：脂溶性高，可透过血脑屏障（阿托品中毒首选），曾用于青光眼，现多作研究工具药。</li>
+</ul>
+</li>
+</ul>
+<h3 id="二-不可逆性抗胆碱酯酶药有机磷酸酯类">（二） 不可逆性抗胆碱酯酶药（有机磷酸酯类） </h3>
+<p><strong>代表药物：敌敌畏、对硫磷等（主要为农药或神经毒剂）</strong></p>
+<ul>
+<li><strong>中毒机制</strong>：与AChE牢固结合（磷酸化），使其永久失活，导致ACh大量堆积，产生强烈、持久的胆碱能效应。</li>
+<li><strong>中毒表现</strong>：
+<ol>
+<li><strong>急性中毒</strong>：
+<ul>
+<li>M样症状：瞳孔缩小、流涎、出汗、支气管痉挛、腹痛、腹泻、心率减慢。</li>
+<li>N样症状：肌束颤动、肌无力、心动过速（交感神经节兴奋）。</li>
+<li>CNS症状：先兴奋（躁动、惊厥）后抑制（昏迷、呼吸衰竭）。</li>
+</ul>
+</li>
+<li><strong>慢性中毒</strong>：神经衰弱、多发性神经炎等。</li>
+</ol>
+</li>
+<li><strong>解毒原则</strong>：
+<ol>
+<li><strong>清除毒物</strong>：脱离接触，清洗皮肤/胃。</li>
+<li><strong>特效解毒药</strong>：
+<ul>
+<li><strong>M受体阻断药（阿托品）</strong>：对抗M样症状及部分CNS症状，需早期、足量、反复使用至“阿托品化”，即瞳孔扩大、颜面潮红、腺体分泌减少、肺部湿啰音减少、意识好转。</li>
+<li><strong>AChE复活药（氯解磷定、碘解磷定）</strong>：恢复AChE活性，对N样症状（肌颤）疗效显著，应尽早使用。</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<hr>
+<h2 id="三--临床应用与不良反应对比">三、 临床应用与不良反应对比 </h2>
+<table>
+<thead>
+<tr>
+<th>药物分类</th>
+<th>代表药物</th>
+<th>主要作用机制</th>
+<th>核心临床应用</th>
+<th>主要不良反应/注意</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M受体激动剂</td>
+<td>毛果芸香碱</td>
+<td>激动M受体</td>
+<td>青光眼、虹膜炎</td>
+<td>视力模糊、眉弓痛、M样全身症状</td>
+</tr>
+<tr>
+<td>可逆性抗AChE药</td>
+<td>新斯的明</td>
+<td>可逆性抑制AChE</td>
+<td>重症肌无力、术后肠麻</td>
+<td>胆碱能危象（过量）、禁用于梗阻/哮喘</td>
+</tr>
+<tr>
+<td>不可逆性抗AChE药</td>
+<td>有机磷农药</td>
+<td>不可逆性抑制AChE</td>
+<td>无（主要为中毒）</td>
+<td>急性中毒：M/N/CNS症状；需阿托品+解磷定</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="四--复习要点提示">四、 复习要点提示 </h2>
+<ol>
+<li><strong>毛果芸香碱</strong>对眼的作用是“<strong>缩瞳、降低眼内压、调节痉挛（近视）</strong>”，与阿托品完全相反。</li>
+<li><strong>新斯的明</strong>对<strong>骨骼肌、胃肠、膀胱</strong>作用强，对<strong>心血管、眼、腺体</strong>作用弱。</li>
+<li><strong>有机磷中毒</strong>解救“<strong>阿托品化</strong>”指征：瞳孔扩大、颜面潮红、腺体分泌减少、肺部湿啰音减少、意识好转。</li>
+<li>注意区分<strong>可逆性</strong>与<strong>不可逆性</strong>抗AChE药的作用持续时间与临床意义。</li>
+</ol>
+<hr>
+<blockquote>
+<p><strong>临床联系</strong>：在复习时，可结合病例思考：一名青光眼患者，为什么选用毛果芸香碱而非新斯的明滴眼？一名术后尿潴留患者，在排除机械性梗阻后，为何可选用新斯的明？</p>
+</blockquote>
+<h1 id="胆碱受体阻断剂cholinoceptor-antagonists">胆碱受体阻断剂（Cholinoceptor Antagonists） </h1>
+<h2 id="概述-1">概述 </h2>
+<ul>
+<li><strong>作用机制</strong>：与胆碱受体结合，阻断ACh或胆碱受体激动剂的作用。</li>
+<li><strong>分类</strong>：按受体选择性分为<strong>M受体阻断药</strong>和<strong>N受体阻断药</strong>（N₁和N₂受体阻断药）。</li>
+</ul>
+<hr>
+<h2 id="一--m胆碱受体阻断药">一、 M胆碱受体阻断药 </h2>
+<h3 id="一-阿托品类生物碱天然来源">（一） 阿托品类生物碱（天然来源） </h3>
+<p><strong>代表药物：阿托品（Atropine）</strong></p>
+<ul>
+<li><strong>药理作用</strong>（阻断M受体）：
+<ol>
+<li><strong>眼</strong>：
+<ul>
+<li>扩瞳（瞳孔括约肌松弛）</li>
+<li>升高眼内压（前房角变窄，房水流出受阻）</li>
+<li>调节麻痹（睫状肌松弛，视近物模糊）</li>
+</ul>
+</li>
+<li><strong>腺体</strong>：抑制分泌（唾液腺、汗腺、呼吸道腺体最敏感）。</li>
+<li><strong>平滑肌</strong>：松弛内脏平滑肌（胃肠道、支气管、膀胱等，对胆管、子宫作用较弱）。</li>
+<li><strong>心血管</strong>：
+<ul>
+<li>心率：治疗量部分患者心率短暂减慢（阻断副交感节后M₁受体，减弱Ach释放的负反馈），较大剂量阻断窦房结M₂受体，解除迷走抑制，使心率加快。</li>
+<li>血管与血压：治疗量无明显影响，大剂量可扩张皮肤血管（直接作用或体温升高代偿性散热）。</li>
+</ul>
+</li>
+<li><strong>中枢神经系统</strong>：治疗量无影响，较大剂量兴奋延髓及高级中枢；中毒量可见中枢中毒症状，继续增加由兴奋转为抑制。</li>
+</ol>
+</li>
+<li><strong>临床应用</strong>：
+<ol>
+<li><strong>内脏绞痛</strong>（解除平滑肌痉挛）：胃肠绞痛、膀胱刺激症状疗效较好，胆肾绞痛常需合用镇痛药。</li>
+<li><strong>麻醉前给药</strong>：抑制呼吸道腺体分泌，防止吸入性肺炎。</li>
+<li><strong>眼科应用</strong>：
+<ul>
+<li>虹膜睫状体炎：松弛睫状肌，消炎止痛，防止粘连。</li>
+<li>验光配镜：儿童睫状肌麻痹验光。</li>
+<li>检查眼底：短暂扩瞳。</li>
+</ul>
+</li>
+<li><strong>缓慢型心律失常</strong>（迷走神经过度兴奋所致窦房阻滞、房室阻滞等）。</li>
+<li><strong>感染性休克</strong> 解除血管痉挛，舒张外周血管（要用大剂量；高热或心率过快不宜使用）。</li>
+<li><strong>有机磷酸酯类中毒解救</strong>（对抗M样症状）。</li>
+</ol>
+</li>
+<li><strong>不良反应</strong>：
+<ul>
+<li>常见：口干、视力模糊、心悸、皮肤干燥潮红、排尿困难、便秘。</li>
+<li>过量中毒：中枢兴奋（烦躁、谵妄、惊厥）→ 中枢抑制（昏迷、呼吸麻痹）。</li>
+</ul>
+</li>
+<li><strong>禁忌症</strong>：青光眼（尤其是闭角型）、前列腺肥大、幽门梗阻、高热患者。</li>
+</ul>
+<p><strong>其他天然生物碱</strong>：</p>
+<ul>
+<li><strong>山莨菪碱（Anisodamine）</strong>：
+<ul>
+<li>作用与阿托品相似，但抑制唾液分泌、扩瞳作用较弱。</li>
+<li><strong>特点</strong>：对血管痉挛的解痉作用选择性较高。不易透过血脑屏障。</li>
+<li><strong>应用</strong>：感染性休克、内脏平滑肌绞痛。</li>
+</ul>
+</li>
+<li><strong>东莨菪碱（Scopolamine）</strong>：
+<ul>
+<li><strong>特点</strong>：中枢抑制作用强（镇静、催眠、遗忘），抑制腺体分泌作用强于阿托品。</li>
+<li><strong>应用</strong>：麻醉前给药、晕动病、妊娠或放疗所致呕吐、帕金森病。</li>
+</ul>
+</li>
+</ul>
+<h3 id="二-合成解痉药选择性m受体亚型阻断">（二） 合成解痉药（选择性M受体亚型阻断） </h3>
+<p><strong>1. 季铵类解痉药</strong></p>
+<ul>
+<li><strong>代表药</strong>：<strong>溴丙胺太林（Propantheline bromide，普鲁本辛）</strong>。</li>
+<li><strong>特点</strong>：脂溶性低，口服吸收差，不易透过血脑屏障（无中枢作用）。</li>
+<li><strong>作用</strong>：选择性阻断胃肠道M受体，解痉和抑制胃液分泌作用强而持久。</li>
+<li><strong>应用</strong>：胃十二指肠溃疡、胃肠痉挛、泌尿道痉挛、遗尿症。</li>
+</ul>
+<p><strong>2. 叔胺类解痉药</strong></p>
+<ul>
+<li><strong>代表药</strong>：<strong>贝那替秦（Benactyzine，胃复康）</strong>。</li>
+<li>**特点<br>
+**：脂溶性高，口服易吸收，可透过血脑屏障（有中枢作用）。</li>
+<li><strong>作用</strong>：缓解平滑肌痉挛，抑制胃液分泌，兼有中枢安定作用。</li>
+<li><strong>应用</strong>：兼有焦虑症的消化性溃疡、胃酸过多、肠蠕动亢进、膀胱刺激征。</li>
+</ul>
+<h3 id="三-选择性m1受体阻断药">（三） 选择性M₁受体阻断药 </h3>
+<ul>
+<li><strong>代表药</strong>：<strong>哌仑西平（Pirenzepine）、替仑西平（Telenzepine）</strong>。</li>
+<li><strong>作用</strong>：选择性阻断胃壁细胞M₁受体，抑制胃酸及胃蛋白酶分泌。</li>
+<li><strong>应用</strong>：消化性溃疡（现已少用，多被PPI取代）。</li>
+</ul>
+<hr>
+<h2 id="二--n胆碱受体阻断药">二、 N胆碱受体阻断药 </h2>
+<h3 id="一-n1受体阻断药神经节阻断药">（一） N₁受体阻断药（神经节阻断药） </h3>
+<ul>
+<li><strong>代表药</strong>：<strong>美卡拉明、樟磺咪芬</strong>（曾用于控制性降压）。</li>
+<li><strong>作用</strong>：同时阻断交感与副交感神经节，作用广泛复杂。</li>
+<li><strong>应用</strong>：因副作用多（体位性低血压、顽固性便秘、尿潴留等），<strong>现仅限短时控制性降压</strong>（如主动脉瘤手术）。</li>
+</ul>
+<h3 id="二-n2受体阻断药骨骼肌松弛药">（二） N₂受体阻断药（骨骼肌松弛药） </h3>
+<h4 id="1-去极化型肌松药">1. 去极化型肌松药 </h4>
+<p><strong>代表药：琥珀胆碱（Succinylcholine，司可林）</strong></p>
+<ul>
+<li><strong>作用机制</strong>：与N₂受体结合，产生持续性去极化，使受体不能对Ach起反应，最终肌肉松弛。</li>
+<li><strong>特点</strong>：
+<ul>
+<li>起效快（1 min），维持时间短（5-10 min）。</li>
+<li>肌松前可出现短暂肌束颤动。</li>
+<li>连续用药可产生快速耐受性。</li>
+<li>抗胆碱酯酶药（如新斯的明）<strong>不能拮抗</strong>其作用，反会增强。</li>
+<li>治疗量无神经节阻断作用。</li>
+</ul>
+</li>
+<li><strong>临床应用</strong>：<strong>气管内插管、短时小手术、内镜检查</strong>。</li>
+<li><strong>不良反应</strong>：
+<ul>
+<li><strong>窒息</strong>（过量可制呼吸肌麻痹）。</li>
+<li><strong>眼内压升高</strong>（青光眼、白内障晶状体摘除术禁用）。</li>
+<li><strong>恶性高热</strong>（遗传性疾病，与氟烷合用易发生）。</li>
+<li><strong>心血管反应</strong>（兴奋迷走，心动过缓、心搏骤停；兴奋交感血压升高）。</li>
+<li><strong>血钾升高</strong>（烧伤、软组织损伤、肾功能不全者禁用）。</li>
+<li><strong>术后肌痛</strong>（肌束颤动导致肌梭损伤）。</li>
+</ul>
+</li>
+</ul>
+<h4 id="2-非去极化型肌松药竞争性肌松药">2. 非去极化型肌松药（竞争性肌松药） </h4>
+<p><strong>代表药：筒箭毒碱（d-Tubocurarine，经典药，现少用）、阿曲库铵（Atracurium）、泮库溴铵（Pancuronium）等</strong></p>
+<ul>
+<li><strong>作用机制</strong>：与ACh竞争性结合N₂受体，本身无活性，阻断神经肌肉传导。</li>
+<li><strong>特点</strong>：
+<ul>
+<li>肌松前无肌束颤动。</li>
+<li>吸入性全麻药（如恩氟烷）和氨基糖苷类抗生素可增强其肌松作用。</li>
+<li>作用可被抗胆碱酯酶药（如新斯的明）<strong>拮抗</strong>。</li>
+</ul>
+</li>
+<li><strong>临床应用</strong>：麻醉辅助用药，维持肌松。</li>
+<li><strong>不良反应</strong>：呼吸肌麻痹（主要），大剂量可阻断神经节及促进组胺释放（筒箭毒碱明显）。</li>
+</ul>
+<hr>
+<h2 id="三--临床应用与对比总结">三、 临床应用与对比总结 </h2>
+<table>
+<thead>
+<tr>
+<th>药物分类</th>
+<th>代表药物</th>
+<th>主要作用靶点</th>
+<th>核心临床应用</th>
+<th>主要不良反应/特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M受体阻断药</td>
+<td>阿托品</td>
+<td>M受体（非选择性）</td>
+<td>内脏绞痛、麻醉前给药、虹膜炎、缓慢型心律失常</td>
+<td>口干、视力模糊、心悸、排尿困难；青光眼、前列腺肥大禁用</td>
+</tr>
+<tr>
+<td>合成解痉药</td>
+<td>溴丙胺太林</td>
+<td>胃肠道M受体</td>
+<td>消化性溃疡、胃肠痉挛</td>
+<td>无中枢作用</td>
+</tr>
+<tr>
+<td>N₁受体阻断药</td>
+<td>美卡拉明</td>
+<td>神经节N₁受体</td>
+<td>控制性降压（少用）</td>
+<td>体位性低血压、便秘等广泛副作用</td>
+</tr>
+<tr>
+<td>N₂受体阻断药（除极化型肌松药）</td>
+<td>琥珀胆碱</td>
+<td>骨骼肌N₂受体</td>
+<td>气管插管、短时手术</td>
+<td>恶性高热、血钾升高、术后肌痛；作用不可被新斯的明逆转</td>
+</tr>
+<tr>
+<td>N₂受体阻断药（竞争性肌松药）</td>
+<td>阿曲库铵</td>
+<td>骨骼肌N₂受体</td>
+<td>麻醉辅助维持肌松</td>
+<td>呼吸肌麻痹；作用可被新斯的明逆转</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="四--复习要点与对比">四、 复习要点与对比 </h2>
+<ol>
+<li><strong>“阿托品化”与阿托品中毒</strong>：是临床应用（如有机磷中毒解救）与药物过量的核心鉴别点。</li>
+<li><strong>眼睛作用对比</strong>：
+<ul>
+<li><strong>毛果芸香碱（激动剂）</strong>：缩瞳、降眼压、调节痉挛（近视）。</li>
+<li><strong>阿托品（阻断剂）</strong>：扩瞳、升眼压、调节麻痹（远视模糊）。</li>
+</ul>
+</li>
+<li><strong>肌松药对比</strong>：
+<ul>
+<li><strong>琥珀胆碱</strong>：去极化型，作用快而短，有肌颤，<strong>不可被新斯的明逆转</strong>。</li>
+<li><strong>阿曲库铵等</strong>：非去极化型，作用可被吸入性麻醉药增强，<strong>可被新斯的明逆转</strong>。</li>
+</ul>
+</li>
+<li><strong>特殊注意</strong>：
+<ul>
+<li>阿托品用于<strong>缓慢型心律失常</strong>，但<strong>禁用于青光眼和前列腺肥大</strong>。</li>
+<li>琥珀胆碱禁用于<strong>大面积烧伤、严重创伤、高血钾患者</strong>。</li>
+</ul>
+</li>
+</ol>
+<blockquote>
+<p><strong>临床联系思考</strong>：</p>
+<ol>
+<li>一名患者需行全身麻醉，麻醉前为何常使用阿托品？麻醉中需进行气管插管和维持肌松，应分别选择何种肌松药？为什么？</li>
+<li>有机磷农药中毒患者，如何使用阿托品和新斯的明？两者作用机制是否矛盾？</li>
+</ol>
+</blockquote>
+<h1 id="肾上腺素能受体激动剂-adrenoceptor-agonists">肾上腺素能受体激动剂 (Adrenoceptor Agonists) </h1>
+<h2 id="概述-2">概述 </h2>
+<ul>
+<li><strong>定义</strong>：一类能激动肾上腺素能受体（α 和/或 β 受体），产生与交感神经兴奋效应相似的药物，亦称<strong>拟交感胺</strong>。</li>
+<li><strong>构效关系</strong>：基本化学结构为<strong>β-苯乙胺</strong>。其作用强度、持续时间及对α/β受体的选择性受苯环、α位、β位碳原子上的氢被不同基团取代的影响。</li>
+</ul>
+<p>以下是肾上腺素能受体各亚型的分布、效应及代表药物的总结表格，这对于系统理解拟交感药和抗交感药的作用至关重要。</p>
+<h3 id="-肾上腺素能受体效应总览表">📊 肾上腺素能受体效应总览表 </h3>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">受体类型</th>
+<th style="text-align:left">主要分布部位</th>
+<th style="text-align:left">激动时的主要效应</th>
+<th style="text-align:left">代表性激动剂</th>
+<th style="text-align:left">代表性拮抗剂</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>α₁受体</strong></td>
+<td style="text-align:left">血管平滑肌（皮肤、黏膜、内脏）、瞳孔开大肌、前列腺、膀胱括约肌。</td>
+<td style="text-align:left">1. <strong>血管收缩</strong> → 血压升高。<br>2. <strong>瞳孔散大</strong>（散瞳）。<br>3. 内脏平滑肌收缩。</td>
+<td style="text-align:left">去甲肾上腺素、去氧肾上腺素</td>
+<td style="text-align:left">酚妥拉明、哌唑嗪</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>α₂受体</strong></td>
+<td style="text-align:left"><strong>突触前膜</strong>（负反馈调节）、中枢神经系统、部分血管平滑肌、胰岛β细胞。</td>
+<td style="text-align:left">1. <strong>抑制去甲肾上腺素释放</strong>（负反馈）。<br>2. 中枢性<strong>降压</strong>（如可乐定）。<br>3. 促进血小板聚集。</td>
+<td style="text-align:left">可乐定、羟甲唑啉</td>
+<td style="text-align:left">育亨宾</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>β₁受体</strong></td>
+<td style="text-align:left"><strong>心脏</strong>（窦房结、房室结、心肌）、肾脏近球细胞。</td>
+<td style="text-align:left">1. <strong>心率加快</strong>（正性频率）。<br>2. <strong>传导加快</strong>（正性传导）。<br>3. <strong>心肌收缩力增强</strong>（正性肌力）。<br>4. 促进<strong>肾素分泌</strong>。</td>
+<td style="text-align:left">肾上腺素、异丙肾上腺素、多巴酚丁胺</td>
+<td style="text-align:left">美托洛尔、阿替洛尔</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>β₂受体</strong></td>
+<td style="text-align:left">支气管平滑肌、血管平滑肌（骨骼肌、冠状动脉）、肝脏、骨骼肌、子宫。</td>
+<td style="text-align:left">1. <strong>支气管舒张</strong>。<br>2. <strong>骨骼肌和冠脉血管舒张</strong>。<br>3. <strong>糖原分解</strong>升高血糖。<br>4. <strong>子宫平滑肌松弛</strong>。</td>
+<td style="text-align:left">沙丁胺醇、特布他林、肾上腺素</td>
+<td style="text-align:left">布托洛尔</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>β₃受体</strong></td>
+<td style="text-align:left">脂肪组织、膀胱逼尿肌。</td>
+<td style="text-align:left">1. <strong>促进脂肪分解</strong>（产热）。<br>2. <strong>促进膀胱舒张</strong>。</td>
+<td style="text-align:left">米拉贝隆</td>
+<td style="text-align:left">暂无常用药</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>多巴胺受体 (D₁)</strong></td>
+<td style="text-align:left">肾、肠系膜、冠状血管平滑肌。</td>
+<td style="text-align:left"><strong>血管舒张</strong> → 增加肾血流量和滤过率。</td>
+<td style="text-align:left">多巴胺、非诺多泮</td>
+<td style="text-align:left">暂无常用药</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="一--直接作用的拟肾上腺素药">一、 直接作用的拟肾上腺素药 </h2>
+<h3 id="一-α-β受体激动药">（一） α、β受体激动药 </h3>
+<p><strong>代表药物：肾上腺素 (Adrenaline, Epinephrine)</strong></p>
+<ul>
+<li><strong>作用</strong>：对α1、α2、β1、β2受体均有强大的激动作用。</li>
+<li><strong>临床应用</strong>：
+<ol>
+<li><strong>心脏骤停</strong>：心室内注射，兴奋心脏起搏点。</li>
+<li><strong>过敏性休克</strong>（<strong>首选药</strong>）：收缩血管、升高血压、舒张支气管、抑制过敏介质释放。</li>
+<li><strong>支气管哮喘急性发作</strong>：皮下或肌注，强效支气管舒张。</li>
+<li><strong>与局麻药配伍</strong>：收缩局部血管，延缓局麻药吸收，延长作用时间并减少毒性。</li>
+<li><strong>局部止血</strong>：如鼻黏膜、齿龈出血。</li>
+</ol>
+</li>
+<li><strong>不良反应</strong>：心悸、烦躁、头痛、血压升高、心律失常，严重者可致心室颤动。</li>
+</ul>
+<p><strong>代表药物：多巴胺 (Dopamine)</strong></p>
+<ul>
+<li><strong>作用</strong>：激动α、β1受体及外周多巴胺受体（D1受体），作用呈剂量依赖性。
+<ul>
+<li>小剂量：激动D1受体，舒张肾、肠系膜血管，增加肾血流和滤过率。</li>
+<li>中剂量：激动β1受体，增强心肌收缩力，增加心输出量。</li>
+<li>大剂量：激动α1受体，收缩血管，升高血压。</li>
+</ul>
+</li>
+<li><strong>临床应用</strong>：<strong>各种休克</strong>（尤其伴心收缩力减弱、尿量减少者）、急性肾衰竭（与利尿药合用）。</li>
+<li><strong>不良反应</strong>：剂量过大可致心动过速、心律失常、肾血管收缩导致肾功能下降。</li>
+</ul>
+<p><strong>代表药物：麻黄碱 (Ephedrine)</strong></p>
+<ul>
+<li><strong>特点</strong>：<strong>天然生物碱</strong>，性质稳定，口服有效；作用弱而持久；中枢兴奋作用显著；易产生快速耐受性。</li>
+<li><strong>作用机制</strong>：直接激动α、β受体 + 促进去甲肾上腺素能神经末梢释放递质（间接作用）。</li>
+<li><strong>临床应用</strong>：轻症哮喘预防与治疗、鼻黏膜充血所致鼻塞、防治硬膜外麻醉等引起的低血压。</li>
+<li><strong>不良反应</strong>：中枢兴奋所致失眠、震颤、心悸等。</li>
+</ul>
+<h3 id="二-主要作用于α受体的激动药">（二） 主要作用于α受体的激动药 </h3>
+<p><strong>1. α1, α2受体激动药</strong><br>
+<strong>代表药物：去甲肾上腺素 (Noradrenaline, Norepinephrine)</strong></p>
+<ul>
+<li><strong>作用</strong>：主要激动α1、α2受体，对β1受体作用较弱，对β2受体几乎无作用。</li>
+<li><strong>临床应用</strong>：
+<ol>
+<li><strong>休克与低血压</strong>：仅限于神经源性休克早期、嗜铬细胞瘤切除后等<strong>药物中毒性低血压</strong>的急救，或补足血容量后血压仍不升的休克。</li>
+<li><strong>上消化道出血</strong>：口服，收缩食管或胃黏膜血管产生局部止血作用。</li>
+</ol>
+</li>
+<li><strong>不良反应与注意事项</strong>：
+<ul>
+<li><strong>局部组织缺血坏死</strong>（静滴外漏）：用酚妥拉明局部浸润注射对抗。</li>
+<li><strong>急性肾衰竭</strong>（肾血管剧烈收缩）：用药期间需保持尿量 &gt; 25 ml/h。</li>
+<li>禁用于高血压、动脉硬化、器质性心脏病及少尿患者。</li>
+</ul>
+</li>
+</ul>
+<p><strong>2. α1受体激动药</strong><br>
+<strong>代表药物：去氧肾上腺素 (Phenylephrine， 新福林)</strong></p>
+<ul>
+<li><strong>作用与应⽤</strong>：
+<ol>
+<li><strong>升高血压</strong>：用于麻醉或药物所致的低血压。</li>
+<li><strong>扩瞳检查</strong>：激动瞳孔开大肌α1受体，快速短效扩瞳（用于眼底检查）。</li>
+<li><strong>减轻鼻充血</strong>：作为鼻喷剂。</li>
+</ol>
+</li>
+<li><strong>特点</strong>：对β受体作用微弱，心率可因血压升高反射性减慢。</li>
+</ul>
+<p><strong>3. α2受体激动药</strong><br>
+<strong>代表药物：可乐定 (Clonidine)</strong></p>
+<ul>
+<li><strong>作用部位</strong>：主要激动中枢α2受体（抑制性神经元）和延髓孤束核咪唑啉I1受体。</li>
+<li><strong>核心应用</strong>：<strong>降血压</strong>（治疗中度高血压）。此外也用于偏头痛、痛经及阿片类药物戒断症状。</li>
+</ul>
+<h3 id="三-主要作用于β受体的激动药">（三） 主要作用于β受体的激动药 </h3>
+<p><strong>1. β1, β2受体激动药</strong><br>
+<strong>代表药物：异丙肾上腺素 (Isoprenaline)</strong></p>
+<ul>
+<li><strong>作用</strong>：对β1、β2受体均有强大的激动作用，对α受体几乎无作用。</li>
+<li><strong>临床应用</strong>（因对心脏兴奋性强，现应用受限）：
+<ol>
+<li><strong>支气管哮喘急性发作</strong>（舌下或气雾给药）。</li>
+<li><strong>房室传导阻滞</strong>（舌下或静滴）。</li>
+<li><strong>心脏骤停</strong>（心室内注射）。</li>
+</ol>
+</li>
+<li><strong>不良反应</strong>：心悸、头晕、心动过速、心律失常，禁用于冠心病、心肌炎、甲亢。</li>
+</ul>
+<p><strong>2. β1受体激动药</strong><br>
+<strong>代表药物：多巴酚丁胺 (Dobutamine)</strong></p>
+<ul>
+<li><strong>作用</strong>：选择性激动β1受体，正性肌力作用强于正性频率作用。</li>
+<li><strong>核心应用</strong>：<strong>短期治疗心肌梗死或心脏手术后并发的心力衰竭</strong>，增加心输出量。</li>
+<li><strong>特点</strong>：治疗量不增加心肌耗氧量，不易引起心律失常。</li>
+</ul>
+<p><strong>3. β2受体激动药</strong><br>
+<strong>代表药物：沙丁胺醇 (Salbutamol)、特布他林 (Terbutaline)</strong></p>
+<ul>
+<li><strong>作用</strong>：选择性激动β2受体，松弛支气管平滑肌。</li>
+<li><strong>核心应用</strong>：<strong>支气管哮喘</strong>、喘息性支气管炎（控制急性症状首选）。</li>
+<li><strong>特点</strong>：对心脏β1受体作用弱，口服或吸入给药。</li>
+</ul>
+<hr>
+<h2 id="二--间接作用的拟肾上腺素药">二、 间接作用的拟肾上腺素药 </h2>
+<ul>
+<li><strong>作用机制</strong>：本身不直接激动受体，通过促进神经末梢释放去甲肾上腺素或抑制其再摄取而间接发挥作用。</li>
+<li><strong>代表药物</strong>：<strong>间羟胺 (Metaraminol， 阿拉明)</strong>、<strong>酪胺 (Tyramine)</strong>。</li>
+<li><strong>特点</strong>：作用弱而持久；短期内反复用药可产生快速耐受性（因囊泡内递质耗竭）。</li>
+</ul>
+<hr>
+<h2 id="三--主要药物对比与临床应用总结">三、 主要药物对比与临床应用总结 </h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">代表药物</th>
+<th style="text-align:left">主要受体选择性</th>
+<th style="text-align:left">核心临床应用</th>
+<th style="text-align:left">主要不良反应/特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>肾上腺素</strong></td>
+<td style="text-align:left">α1, α2, β1, β2</td>
+<td style="text-align:left"><strong>过敏性休克（首选）</strong>、心脏骤停、支气管哮喘急性发作</td>
+<td style="text-align:left">心悸、血压升高、心律失常</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>去甲肾上腺素</strong></td>
+<td style="text-align:left">α1, α2 (强), β1 (弱)</td>
+<td style="text-align:left">药物中毒性低血压、休克（血容量补足后）</td>
+<td style="text-align:left"><strong>局部坏死</strong>、急性肾衰竭</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>异丙肾上腺素</strong></td>
+<td style="text-align:left">β1, β2 (强)</td>
+<td style="text-align:left">支气管哮喘、房室传导阻滞、心脏骤停</td>
+<td style="text-align:left">心悸、心动过速、心律失常</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>多巴胺</strong></td>
+<td style="text-align:left">D1, β1, α1 (剂量依赖)</td>
+<td style="text-align:left">各种休克（尤伴心衰、少尿）、急性肾衰竭</td>
+<td style="text-align:left">剂量依赖效应，大剂量致肾血管收缩</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>多巴酚丁胺</strong></td>
+<td style="text-align:left">β1 (选择性)</td>
+<td style="text-align:left"><strong>急性心力衰竭</strong>（强心）</td>
+<td style="text-align:left">心率增加相对较轻</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>沙丁胺醇</strong></td>
+<td style="text-align:left">β2 (选择性)</td>
+<td style="text-align:left"><strong>支气管哮喘</strong>（缓解急性症状）</td>
+<td style="text-align:left">心脏反应少，肌肉震颤常见</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>麻黄碱</strong></td>
+<td style="text-align:left">α, β (直接+间接)</td>
+<td style="text-align:left">预防轻症哮喘、鼻塞、低血压</td>
+<td style="text-align:left">中枢兴奋、快速耐受</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="四--复习要点提示-1">四、 复习要点提示 </h2>
+<ol>
+<li><strong>“肾上腺素—过敏性休克首选”</strong>：其升压、强心、舒张支气管、抑制过敏介质释放的综合作用无可替代。</li>
+<li><strong>“去甲肾上腺素—严防外漏与肾衰”</strong>：使用中必须监控注射部位和尿量。</li>
+<li><strong>“多巴胺—剂量是灵魂”</strong>：小剂量利尿，中剂量强心，大剂量升压，临床应用需精确调整滴速。</li>
+<li><strong>“β2激动剂—哮喘急性发作的急救兵”</strong>：沙丁胺醇等是控制哮喘急性症状的首选药物。</li>
+<li>注意区分<strong>直接作用药</strong>（如肾上腺素）与<strong>间接作用药</strong>（如间羟胺）的作用机制，后者易产生快速耐受。</li>
+</ol>
+<blockquote>
+<p><strong>临床联系思考</strong>：</p>
+<ol>
+<li>对于一位因青霉素引起的过敏性休克患者，为何肾上腺素是首选抢救药物？其激动不同受体的效应分别对抗了休克的哪些病理生理环节？</li>
+<li>在抢救一位失血性休克患者时，为何必须在补足血容量的基础上，才能考虑使用去甲肾上腺素升压？</li>
+</ol>
+</blockquote>
+<p>祝您复习顺利，知识掌握牢固！</p>
+
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>
